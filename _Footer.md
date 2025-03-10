@@ -1,0 +1,1 @@
+A Space Cowboy provided these helpful visual aids.
