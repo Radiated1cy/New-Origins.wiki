@@ -1,6 +1,6 @@
 # Guide for performance:
 
-This guide will help you potentially figure out the cause of low performance.
+This guide will help you potentially figure out the cause of low performance. This guide is best experienced when listening to this [music](https://cdn.discordapp.com/attachments/1060008665010143273/1331132761842520226/please_hold_unhinged.wav?ex=67cf20bd&is=67cdcf3d&hm=98a1219c3483f02597e8e52af09bdee951f9119703e827502ef994b7946b68ae&)!
 
 # **Minimum Requirements:**
 - OS - Windows 10 64-bit (1909 or newer)
