@@ -14,7 +14,7 @@ You can find out what your pc has by opening device manager. (Win + X then selec
 
 # Change your video settings:
 
-* Never use VSync.
+* Never use VSync. Minecraft's VSync is terrible, it can in some cases lower your fps by a ton. It's much better to just use the fps slider.
 
 * Reduce game resolution. This can heavily improve performance especially for those with older GPUs. On Macs with retina displays you can reduce the resolution by a lot and not notice it. This is due to Retina displays having a much higher resolution than Minecraft can even render.
 
