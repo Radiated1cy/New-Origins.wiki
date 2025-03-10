@@ -8,6 +8,35 @@
 
 You can find out what your pc has by opening device manager. (Win + X then select device manager.)
 
+# **Allocate more RAM**
+
+If you don't know how much RAM your device has, read the instructions below:
+
+1.
+Open Task Manager (Ctrl + Shift + Esc)
+
+![](https://media.discordapp.net/attachments/282630529898119188/1348516495914831962/Screenshot_1934.png?ex=67cfbf5a&is=67ce6dda&hm=afa8a07f06d8bb30386b5472408af6045b3299757e432ca237d4a2302e784e0c&=)
+
+2.
+Open the performance tab
+
+![](https://media.discordapp.net/attachments/282630529898119188/1348516953941082142/Screenshot_1935.png?ex=67cfbfc8&is=67ce6e48&hm=4b6ed305f0cfe98fdaaf95d4265493f7af122a9c9c76de842f2b111165673911&=)
+
+3.
+Press the memory label, your RAM amount is written in the top right (e.g. 16 GB)
+
+![](https://cdn.discordapp.com/attachments/282630529898119188/1348521692560883783/iu.png?ex=67cfc431&is=67ce72b1&hm=0186f96ba73a58cc6c1d007bf60af7ade9533b6f88cd9e641facbd025d863493&)
+
+Rule of thumb for allocating RAM to Minecraft:
+
+![](https://media.discordapp.net/attachments/282630529898119188/1348522356418678847/iu.png?ex=67cfc4d0&is=67ce7350&hm=8746648e1541fc6eb8fc2c503d0eb0ac6c9243c006032af62a855a904b513510&=)
+
+•
+Less or equal to 8 GB: Allocate between 5 GB (5000 MB) to 5.5 GB (5500 MB)
+
+•
+Greater than 8 GB: Allocate 8 GB (8000 MB) to 10 GB (10000 MB)
+
 # **Ensure your GPU drivers are up to date!**
 
 Updating GPU drivers will ensure you have the best performance boosts provided by your GPU manufacturer. Not updating your drivers can also lead to visual glitches, as well as crashes. Drivers are important!
