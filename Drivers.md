@@ -37,4 +37,4 @@ NVIDIA: https://www.nvidia.com/Download/index.aspx?lang=en-us, when running, pre
 
 ![](https://cdn.discordapp.com/attachments/282630529898119188/1348518756204281866/iu.png?ex=67cfc175&is=67ce6ff5&hm=f44992040253d293f18e3f102d5a28146efd291af6575425f0cca051c5c74ac5&)
 
-### A Space Cowboy provided these helpful visual aids.
+A Space Cowboy provided these helpful visual aids.
