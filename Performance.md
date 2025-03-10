@@ -4,13 +4,19 @@ This guide will help you potentially figure out the cause of low performance.
 
 # **Minimum Requirements:**
 - OS - Windows 10 64-bit (1909 or newer)
-- Processor - Intel Core i5-6600K or AMD Ryzen 5 1600X
+- Processor - Intel Core i5-6600K, AMD Ryzen 5 1600X, M1 chip.
 - Memory - 4 GB RAM
-- Graphics - NVIDIA Geforce GTS 450 / AMD Radeon HD 5570
+- Graphics - NVIDIA Geforce GTS 450, AMD Radeon HD 5570, M1 gpu.
 - Storage - 5 GB available space
 - Additional Notes - We recommend you install the game on SSD drive for better experience.
 
 You can find out what your pc has by opening device manager. (Win + X then select device manager.)
+
+# Change your video settings:
+
+* Never use VSync.
+
+* Reduce game resolution. This can heavily improve performance especially for those with older GPUs. On Macs with retina displays you can reduce the resolution by a lot and not notice it. This is due to Retina displays having a much higher resolution than Minecraft can even render.
 
 # **Allocate more RAM**
 
@@ -32,11 +38,10 @@ Rule of thumb for allocating RAM for Minecraft:
 
 ![](https://media.discordapp.net/attachments/282630529898119188/1348522356418678847/iu.png?ex=67cfc4d0&is=67ce7350&hm=8746648e1541fc6eb8fc2c503d0eb0ac6c9243c006032af62a855a904b513510&=)
 
-•
-Less or equal to 8 GB: Allocate between 5 GB (5028 MB) to 5.5 GB (5528 MB)
 
-•
-Greater than 8 GB: Allocate 8 GB (8028 MB) to 10 GB (10028 MB)
+* Less or equal to 8 GB: Allocate between 5 GB (5028 MB) to 5.5 GB (5528 MB)
+
+* Greater than 8 GB: Allocate 8 GB (8028 MB) to 10 GB (10028 MB)
 
 # **Ensure your GPU drivers are up to date!**
 
@@ -65,15 +70,11 @@ Note that your PC might also have a integrated GPU, so you'll have GPU 0 and GPU
 
 Here is driver downloads by manufacturer:
 
-•
-AMD: https://www.amd.com/en/support, press Download Windows Drivers
+* AMD: https://www.amd.com/en/support, press Download Windows Drivers
 
-•
-Intel: https://www.intel.com/content/www/us/en/download-center/home.html, press Get Started under Automatically update..
+* Intel: https://www.intel.com/content/www/us/en/download-center/home.html, press Get Started under Automatically update..
 
-•
-NVIDIA: https://www.nvidia.com/Download/index.aspx?lang=en-us, when running, press Express, or if you must use Custom, make sure to select GeForce Experience
-
+* NVIDIA: https://www.nvidia.com/Download/index.aspx?lang=en-us, when running, press Express, or if you must use Custom, make sure to select GeForce Experience
 
 ![](https://cdn.discordapp.com/attachments/282630529898119188/1348518756204281866/iu.png?ex=67cfc175&is=67ce6ff5&hm=f44992040253d293f18e3f102d5a28146efd291af6575425f0cca051c5c74ac5&)
 
