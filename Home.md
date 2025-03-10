@@ -6,6 +6,3 @@ New Origins is a modpack that aims to turn Minecraft into an extremely experimen
 
 This modpack simulates a **Radical RPG** adventure. It attempts to make Minecraft more challenging and enhance the exploration side of the game. It's also optimized for lower end PCs! This modpack adds tons of new structures and mechanics to give it the RPG feel. For bigger servers with many people you can use /guild to create teams. Pressing K opens a very huge skill tree with multiple paths to choose from. 
 ***
-
-Getting Started
-Controls
