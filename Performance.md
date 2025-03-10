@@ -16,7 +16,11 @@ You can find out what your pc has by opening device manager. (Win + X then selec
 
 * Never use VSync. Minecraft's VSync is terrible, it can in some cases lower your fps by a ton. It's much better to just use the fps slider.
 
+![](https://media.discordapp.net/attachments/1060008665010143273/1348527382910341171/iu.png?ex=67cfc97e&is=67ce77fe&hm=4919c2cab9b4d1548f37f9cfaf5616d2c5a7e275d8f1f7d5d6d9a2dad986de70&=&format=webp&quality=lossless)
+
 * Reduce game resolution. This can heavily improve performance especially for those with older GPUs. On Macs with retina displays you can reduce the resolution by a lot and not notice it. This is due to Retina displays having a much higher resolution than Minecraft can even render.
+
+![](https://media.discordapp.net/attachments/1060008665010143273/1348527657473675304/Screenshot_2025-03-10_012722.png?ex=67cfc9bf&is=67ce783f&hm=4bc02e3c7b519014dff574977d0939f762d2032154ce94c08a7d05c71cc6e2d3&=&format=webp&quality=lossless)
 
 # **Allocate more RAM**
 
