@@ -1,0 +1,40 @@
+# **Ensure your GPU drivers are up to date!**
+
+Updating GPU drivers will ensure you have the best performance boosts provided by your GPU manufacturer. Not updating your drivers can also lead to visual glitches, as well as crashes. Drivers are important!
+
+If you don't know which GPU you have, read the instructions below:
+
+**1.**
+Open Task Manager (Ctrl + Shift + Esc)
+
+![](https://cdn.discordapp.com/attachments/282630529898119188/1348516495914831962/Screenshot_1934.png?ex=67cfbf5a&is=67ce6dda&hm=afa8a07f06d8bb30386b5472408af6045b3299757e432ca237d4a2302e784e0c&)
+
+**2.**
+Open the performance tab
+
+![](https://cdn.discordapp.com/attachments/282630529898119188/1348516953941082142/Screenshot_1935.png?ex=67cfbfc8&is=67ce6e48&hm=4b6ed305f0cfe98fdaaf95d4265493f7af122a9c9c76de842f2b111165673911&)
+
+**3.**
+Press GPU 0, your GPU is written on the top right (e.g. NVIDIA GeForce GTX 1070 Ti)
+
+![](https://cdn.discordapp.com/attachments/282630529898119188/1348517500899430420/iu.png?ex=67cfc04a&is=67ce6eca&hm=36ed5566f0517a5534158d6dcb6b84966973f3cff06199d9b242d1f780f83137&)
+
+note: It is possible your pc has multiple GPUs (you will see a GPU 0 and GPU 1). usually GPU 1 will be the dedicated (aka usually better) GPU, and it will usually be from either AMD or NVIDIA.
+
+![](https://cdn.discordapp.com/attachments/282630529898119188/1348518148218818571/iu.png?ex=67cfc0e4&is=67ce6f64&hm=fbfec3f4c41d1512f529adc530c11de486fa098b688b8a49556e09f50a9e8204&)
+
+Driver downloads by manufacturer:
+
+•
+AMD: https://www.amd.com/en/support, press Download Windows Drivers
+
+•
+Intel: https://www.intel.com/content/www/us/en/download-center/home.html, press Get Started under Automatically update..
+
+•
+NVIDIA: https://www.nvidia.com/Download/index.aspx?lang=en-us, when running, press Express, or if you must use Custom, make sure to select GeForce Experience
+
+
+![](https://cdn.discordapp.com/attachments/282630529898119188/1348518756204281866/iu.png?ex=67cfc175&is=67ce6ff5&hm=f44992040253d293f18e3f102d5a28146efd291af6575425f0cca051c5c74ac5&)
+
+### A Space Cowboy provided these helpful visual aids.
