@@ -1,3 +1,7 @@
+# Guide for performance:
+
+This guide will help you potentially figure out the cause of low performance.
+
 # **Minimum Requirements:**
 - OS - Windows 10 64-bit (1909 or newer)
 - Processor - Intel Core i5-6600K or AMD Ryzen 5 1600X
