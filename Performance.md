@@ -1,3 +1,11 @@
+# **Requirements:**
+- OS - Windows 10 64-bit (1909 or newer)
+- Processor - Intel Core i5-6600K or AMD Ryzen 5 1600X
+- Memory - 4 GB RAM
+- Graphics - NVIDIA Geforce GTS 450 / AMD Radeon HD 5570
+- Storage - 5 GB available space
+- Additional Notes - We recommend you install the game on SSD drive for better experience.
+
 # **Ensure your GPU drivers are up to date!**
 
 Updating GPU drivers will ensure you have the best performance boosts provided by your GPU manufacturer. Not updating your drivers can also lead to visual glitches, as well as crashes. Drivers are important!
