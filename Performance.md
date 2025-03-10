@@ -6,7 +6,7 @@
 - Storage - 5 GB available space
 - Additional Notes - We recommend you install the game on SSD drive for better experience.
 
-You can find out what you have by opening device manager (Win + X then select device manager.)
+You can find out what your pc has by opening device manager. (Win + X then select device manager.)
 
 # **Ensure your GPU drivers are up to date!**
 
