@@ -38,6 +38,8 @@ If you don't know how much RAM your device has, read the instructions below:
 
 ![](https://cdn.discordapp.com/attachments/282630529898119188/1348521692560883783/iu.png?ex=67cfc431&is=67ce72b1&hm=0186f96ba73a58cc6c1d007bf60af7ade9533b6f88cd9e641facbd025d863493&)
 
+If you don't know how to allocate more ram search for your specific launcher.
+
 Rule of thumb for allocating RAM for Minecraft:
 
 ![](https://media.discordapp.net/attachments/282630529898119188/1348522356418678847/iu.png?ex=67cfc4d0&is=67ce7350&hm=8746648e1541fc6eb8fc2c503d0eb0ac6c9243c006032af62a855a904b513510&=)
