@@ -20,6 +20,8 @@ You can find out what your pc has by opening device manager. (Win + X then selec
 
 * Reduce game resolution. This can heavily improve performance especially for those with older GPUs. On Macs with retina displays you can reduce the resolution by a lot and not notice it. This is due to Retina displays having a much higher resolution than Minecraft can even render.
 
+* Disable Distant Horizons. This can impact performance for those with older CPUs and GPUs. Or those with low amounts of ram. If you're having fps troubles its recommended to try disabling this or lowering the settings.
+
 ![](https://media.discordapp.net/attachments/1060008665010143273/1348527657473675304/Screenshot_2025-03-10_012722.png?ex=67cfc9bf&is=67ce783f&hm=4bc02e3c7b519014dff574977d0939f762d2032154ce94c08a7d05c71cc6e2d3&=&format=webp&quality=lossless)
 
 # **Allocate more RAM**
