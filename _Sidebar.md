@@ -10,3 +10,6 @@
 
 ### Dimensions (WIP)
 * [The End](https://github.com/Radiated1cy/New-Origins/wiki/The-End)
+
+### Other
+* [Performance](https://github.com/Radiated1cy/New-Origins/wiki/Performance)
