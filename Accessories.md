@@ -42,6 +42,11 @@ They can be accessed through the **Accessory Menu**, which is opened using the *
 
 ---
 
+**Rings**  
+* All types of **rings** are equipped here, each granting unique effects depending on the type.
+
+---
+
 **Quivers**  
 * All types of **quivers** are equipped here, allow the player to **store arrows** without taking up regular inventory space.
 
