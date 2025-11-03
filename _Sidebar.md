@@ -2,11 +2,11 @@
 
 ### Mechanics
 * [Accessories](https://github.com/Radiated1cy/New-Origins/wiki/Accessories)
-* [Day and Night Cycle](https://github.com/Radiated1cy/Evolved/wiki/Day-and-Night-Cycle)
-* [Hosting worlds](https://github.com/Radiated1cy/Evolved/wiki/Hosting-Worlds)
+* [Day and Night Cycle](https://github.com/Radiated1cy/New-Origins/wiki/Day-and-Night-Cycle)
+* [Hosting worlds](https://github.com/Radiated1cy/New-Origins/wiki/Hosting-Worlds)
 
-### Items/Tools/Armor (EMPTY AS OF RIGHT NOW SORRY)
+### Items/Tools/Armor (WIP)
 
 
-### Dimensions (NOT DONE YET)
-* [The End](https://github.com/Radiated1cy/Evolved/wiki/The-End)
+### Dimensions (WIP)
+* [The End](https://github.com/Radiated1cy/New-Origins/wiki/The-End)
